@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "FORJA — Treino & Progresso",
+  "short_name": "FORJA",
+  "description": "Registro de treinos, cronômetro de descanso, recordes e evolução. Funciona offline.",
+  "lang": "pt-BR",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["standalone", "minimal-ui"],
+  "orientation": "portrait",
+  "background_color": "#0A0D12",
+  "theme_color": "#0A0D12",
+  "categories": ["health", "fitness", "sports"],
+  "prefer_related_applications": false,
+  "icons": [
+    {"src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADAAgMAAAAvsoSUAAAADFBMVEWw4TgKDRIJDRICAxAyY1/VAAABDklEQVR42u3XMQ6CMBQG4EcciIPxBHgLdy9RGDTiwqyDV+EmunsEFmYndxdinLB1gZa25JGaOPwd235AHqTvhwRzEAAAAAAAAAAAAAAAQDhQOEEj0ma4Py9Fbgf7DdFqCC5E0dUKziSXSnN/Ki9DiRVUcoWKAVCzsRXc1NLaBDs1O7OBTN27f/PuQSmqbYDcgNxgYYJTKHBsXz5wb98GqEXuA43IdLCVlfABWcGHBr7V9oDuDVG/eF6QaOAwDuYaqMZBDDAdLFtjPEeAewAA/Btgf944NUIC9nHPbijslsVuiuy2y2/sv88aU+IPN2CxIxw/JLJjKDvosqM0P6zjlwYAAAAAAAAAAAAAICj4AM63xTeG428ZAAAAAElFTkSuQmCC", "sizes": "192x192", "type": "image/png", "purpose": "any maskable"},
+    {"src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIAAgMAAACJFjxpAAAADFBMVEW67zoKDRIKDREFBxB71UJOAAADAUlEQVR42u3cPXLTQBQA4HU84IZwAphU9BTJ0PoINMQUBI6Ai6TMkCOkSZ9LpM8R3LjjGFBQwYx/gj2xpNVG4o2ZbxvN2LNP30greSW/felDcEsAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA9V9Pfi/avCh2Vt8GwK/l5lvR/pebr08BXI7Tog1+tt//l3XfyycAZmnVjtoDfqz7jsoBn9cx0qD1KJiMHzrfFQPOH2Kk120BZ5l9U9YZSOllW8Dt376jUsDGUUzDtufgKuWdv5R3FFPbG9Zks+9FIeB8M8hJ8RCoHwR1gGlukCb8YSFglhukCT8qBNznBmnCD8sAmxdBSgfFF0H9ZZAyB3LLe+E2PpUBtgZybZAmfN11uEeAmzaA0y4An7KDNOJPAAAA9gxwunii6RawCHmTCVg8jjy76BJw9r7qEWUHYLL8LT/qErB8ShnNswCrzoPv3QHejStjpOrp3KvuAMfVE8tUPZt60R3gbfW8LjVNZjoB1EyrUm7fTgA7gjwGfOwT8CYDMO0TcJgBuO4T8DwDMOsTMMoA3PcJGGYArvoEHDQDqm4D3QAe3wgAAAAAAAAAAADyAat/cfPa/H88AlWf795RD4BOGgAAAAAAAAAAAAAAAAAAAMBeA8Jf0XhN500pAAAAAAAAAMC/AoSn88UnNM76BOSkdF73CchJap32CchJ6w1PbA5P7Q5Pbg9P749f4BC+xCN8kUv4Mp/4hU6rZrEbAABA+NJvq+/DCyCEl4AIL4IRXwZkK0hEIZTwUjDhxXDCywGFF0SKLwkVXhQrvCxYfGG08NJw8cXx+m8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAfwCx8qU0vUFzSAAAAABJRU5ErkJggg==", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
